@@ -1,25 +1,6 @@
-# Environment variables and secrets
-.env
-.env.*
-*.pem
-*.key
-.aws/
-credentials
-
-# Python
-__pycache__/
-*.pyc
-venv/
-.venv/
-
-# Node.js
 node_modules/
-npm-debug.log
-
-# Editor files
-.vscode/
-.idea/
-
-# Operating system files
-.DS_Store
-Thumbs.db
+**/node_modules/
+dist/
+**/dist/
+.env
+**/.env
